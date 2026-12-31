@@ -25,7 +25,7 @@ def send_message(user_text):
     response.raise_for_status()
 
     response_data = response.json()
-    messages.append(response_data)
+    messages.append(response_data["message"])
 
     interaction_number += 1
     return response_data
